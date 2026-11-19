@@ -22,7 +22,8 @@
         border: 3px solid black;
     }
 
-    .banner{
+    /**/
+    /* #banner, #bannersF,{
         margin-top: 30px;
         width: 100%;
         height: 300px;
@@ -31,7 +32,87 @@
         color: rgb(8, 8, 8);
         text-align: center;
         align-items: center;
+        overflow: hidden;
+        position: relative;
+        margin: 0 auto;
     }
+
+    .banner{
+        display: flex;
+        width: 100%;
+        
+        animation: rolar 20s linear infinite;
+    }
+
+    .banner img{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        margin-right: 15px;
+        display: block;
+
+    }
+    #banners, #bannersF, .banner:hover {
+        animation-play-state: paused;
+    }
+    @keyframes rolar {
+        0%{ transform: translateX(0);}
+        100%{transform: translateX(-50% -15px);}
+    } */
+/* JANELA PRINCIPAL */
+#bannersF {
+    width: 100%;
+    height: 300px;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+    border: 3px solid black;
+    background-color: var(--bg-container);
+}
+
+/* FAIXA DE IMAGENS */
+.banner-track {
+    display: flex;
+    width: 800%;
+    height: 100%;
+    animation: rolar 20s linear infinite;
+}
+
+/* CADA IMAGEM */
+.banner-slide {
+    flex: 0 0 12.5%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* IMAGENS */
+.banner-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* PAUSAR AO PASSAR O MOUSE */
+#bannersF:hover .banner-track {
+    animation-play-state: paused;
+}
+
+/* ANIMAÇÃO */
+@keyframes rolar {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
+
+/**/
     .container-cards{
         background-color: var(--bg-container);
         border: 1px solid var(--borda-suave);
